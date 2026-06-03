@@ -16,8 +16,8 @@ This installs the `mantis` command.
 ### From source
 
 ```bash
-git clone git@github.com:shooding/mantis-cli.git
-cd mantis-cli
+git clone git@github.com:shooding/mantishub-cli.git
+cd mantishub-cli
 pip install -e ".[dev]"
 ```
 
@@ -119,6 +119,13 @@ Add `--json` to any command to get the raw API response, handy for piping into
 ```bash
 mantis --json issue list --project-id 1 | jq '.[].summary'
 ```
+
+## Use as an AI agent skill
+
+This repo ships an [Agent Skill](skills/) that teaches AI coding agents how to
+drive the `mantis` command. The same `SKILL.md` works with **Claude Code**,
+**OpenAI Codex**, and **OpenCode** — see [`skills/README.md`](skills/README.md)
+for one-line install instructions for each.
 
 ## Development
 

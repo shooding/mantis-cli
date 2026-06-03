@@ -39,9 +39,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/shooding/mantis-cli"
-Repository = "https://github.com/shooding/mantis-cli"
-Issues = "https://github.com/shooding/mantis-cli/issues"
+Homepage = "https://github.com/shooding/mantishub-cli"
+Repository = "https://github.com/shooding/mantishub-cli"
+Issues = "https://github.com/shooding/mantishub-cli/issues"
 
 [project.scripts]
 mantis = "mantis_cli.cli:run"

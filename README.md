@@ -8,7 +8,7 @@ pretty tables by default and raw JSON on demand.
 ## Install
 
 ```bash
-pip install mantis-cli
+pip install mantishub-cli
 ```
 
 This installs the `mantis` command.
